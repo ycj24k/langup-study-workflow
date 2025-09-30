@@ -1,0 +1,49 @@
+{
+  "paths": {
+    "course_root": "E:\\project\\sideline\\changshashuziyoumin\\research-report-list\\study",
+    "temp_dir": "temp",
+    "cache_dir": "data/cache",
+    "data_dir": "data"
+  },
+  "server": {
+    "host": "localhost",
+    "port": 8080,
+    "username": "",
+    "password": "",
+    "protocol": "http",
+    "upload_path": "/uploads"
+  },
+  "ui": {
+    "theme": "cosmo",
+    "window_size": "1200x800",
+    "table_page_size": 50,
+    "thumbnail_size": [
+      200,
+      150
+    ]
+  },
+  "media": {
+    "supported_video_formats": [
+      ".mp4",
+      ".avi",
+      ".mov",
+      ".mkv",
+      ".flv",
+      ".wmv"
+    ],
+    "supported_audio_formats": [
+      ".mp3",
+      ".wav",
+      ".flac",
+      ".aac",
+      ".ogg"
+    ],
+    "thumbnail_quality": 85,
+    "max_file_size_mb": 5000
+  },
+  "scan": {
+    "auto_scan_interval": 300,
+    "scan_threads": 4,
+    "cache_duration": 3600
+  }
+}
